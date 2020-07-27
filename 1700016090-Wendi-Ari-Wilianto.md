@@ -8,6 +8,4 @@ terdapat 3 diagram yang masing masing memberikan informasi terkait sarana keseha
 
 **Berikut ini adalah data yang digunakan sebagai bahan dalam memvisualisasikan infografik sarana kesehatan di RIAU :**
 
-
-
-![all views](https://user-images.githubusercontent.com/64460650/88524345-6713b900-d023-11ea-87f1-31fa35096b7c.PNG)
+![rect4309](https://user-images.githubusercontent.com/64460650/88541856-a0f2b880-d03f-11ea-9c1d-0d60769683e0.png)
