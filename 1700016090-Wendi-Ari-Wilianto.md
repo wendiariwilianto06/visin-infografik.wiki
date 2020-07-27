@@ -25,7 +25,7 @@ dari gambar diatas kita bisa melihat informasi jumlah sarana kesehatan terbanyak
 
 gambar diatas dapat memberikan informasi sarana kesehatan terbanyak di RIAU, dan pada informasi tersebut kita dapat melihat bahwa Klinik Pratama sebagai sarana kesehatan terbanyak di RIAU.
 
-### **3. Peningkatan Sarana Kesehatan dari tahun 2018 ke tahun 2019 **
+### **3. Peningkatan Sarana Kesehatan dari tahun 2018 ke tahun 2019**
 
 ![image 3](https://user-images.githubusercontent.com/64460650/88524487-90cce000-d023-11ea-8990-58bf52e07409.PNG)
 
